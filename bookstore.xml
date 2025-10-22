@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BookStore xmlns="http://www.books.org"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:schemaLocation="http://www.books.org BookStore.xsd">
+
+    <Book>
+        <Title>Nairobi Matatu Culture</Title>
+        <Author>Allan Mwaura</Author>
+        <Date>2000</Date>
+        <ISBN>1-58800-235-2</ISBN>
+        <Publisher>Abcd Publishing</Publisher>
+    </Book>
+
+    <Book>
+        <Title>Horse Power</Title>
+        <Author>Tony Clark</Author>
+        <Date>1988</Date>
+        <ISBN>0-440-56908-4</ISBN>
+        <Publisher>Dell Publishing Co.</Publisher>
+    </Book>
+
+    <Book>
+        <Title>Tales Of the Cars</Title>
+        <Author>Earl Karanja</Author>
+        <Date>2001</Date>
+        <ISBN>0-06-482234-7</ISBN>
+        <Publisher>Stomp &amp; Row</Publisher>
+    </Book>
+
+</BookStore>
